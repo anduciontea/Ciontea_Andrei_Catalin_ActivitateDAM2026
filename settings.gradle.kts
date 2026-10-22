@@ -24,4 +24,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "Seminar02_DAM"
 include(":app")
- 
+include(":app:module2")
+include(":app:lab4")

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">lab4</string>
+    <string name="mainButton_text">Adauga Intrare</string>
+    <string name="pcName">Nume unitate</string>
+    <string name="pcNameEx">Ex: Calculator High-End</string>
+    <string name="submitText">Trimite</string>
+    <string name="brandText">Marca Procesor</string>
+    <string name="amd">AMD</string>
+    <string name="intel">Intel</string>
+    <string name="gpuText">Placa Video</string>
+    <string name="nvidia">NVidia</string>
+    <string name="ramText">Spatiu Ram</string>
+    <string name="storageText">Spatiu Stocare</string>
+    <string name="numberHint">Introdu un numar</string>
+    <string name="button2_text">Adauga Intrare Meniu 2</string>
+</resources>
