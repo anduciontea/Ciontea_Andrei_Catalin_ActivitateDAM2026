@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">lab9</string>
+    <string name="deschide_activtate_secundara">Deschide activtate secundara</string>
+    <string name="cere_cod">Cere cod</string>
+    <string name="nume_oras">Nume oras</string>
+    <string name="day">"Day "</string>
+    <string name="_0">0</string>
+    <string name="minimum">Minimum</string>
+    <string name="maximum">Maximum</string>
+</resources>

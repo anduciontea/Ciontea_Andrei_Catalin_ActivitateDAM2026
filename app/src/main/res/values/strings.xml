@@ -1,4 +1,7 @@
 <resources>
     <string name="app_name">Seminar02_DAM</string>
     <string name="deschide_activitate">Deschide Activitate</string>
+    <string name="maximum">Maximum</string>
+    <string name="minimum">Minimum</string>
+    <string name="_0">0</string>
 </resources>

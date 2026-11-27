@@ -26,3 +26,4 @@ rootProject.name = "Seminar02_DAM"
 include(":app")
 include(":app:module2")
 include(":app:lab4")
+include(":app:lab9")
